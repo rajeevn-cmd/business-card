@@ -1,0 +1,45 @@
+body {
+    margin: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.profilephoto {
+    width: 100px;
+}
+
+.card {
+    padding: 20px;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px;
+    width: 400px;
+    margin: 0 auto;
+    text-align: center;
+    border: 1px solid #e2e8f0; /* Very light gray */
+    border-radius: 12px; /* Smoother, rounded corners */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); /* Adds a slight "lift" */
+    background: #F7FAFC;
+    color: #2b2839;
+    border: 2px solid transparent;
+    transition: border-color 0.4s ease, background-color 0.4s ease;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.card:hover {
+    /* Change this to match the navy or gold we discussed */
+    border-color: #1A365D; 
+    background-color: #ffffff; /* brightens the card slightly */
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
